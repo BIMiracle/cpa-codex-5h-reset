@@ -6,7 +6,7 @@ Quota queries can recover OAuth credentials through the optional CPA `host.auth.
 
 [中文](README.md) | English
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/BIMiracle/cpa-codex-5h-reset)](https://github.com/BIMiracle/cpa-codex-5h-reset/releases)
 
 Send lightweight requests to your Codex Plus accounts in CPA on a daily schedule. After a failure, the plugin checks the five-hour quota reset time and waits before retrying. Use the management page to configure schedules, inspect quotas, and trigger requests manually. Supports Windows, macOS, and Linux.
@@ -189,7 +189,7 @@ cpa-codex-5h-reset/
 ├── registry.json           # CPA plugin store source
 ├── README.md               # Chinese README (default)
 ├── README_EN.md            # English README
-└── LICENSE                 # MIT license
+└── LICENSE                 # MITNC-1.0 license
 ```
 
 ## Star History
@@ -198,4 +198,4 @@ cpa-codex-5h-reset/
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under [MITNC-1.0](LICENSE). Third-party dependencies retain their own licenses.

@@ -4,7 +4,7 @@
 
 中文 | [English](README_EN.md)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/BIMiracle/cpa-codex-5h-reset)](https://github.com/BIMiracle/cpa-codex-5h-reset/releases)
 
 为 CPA 中的 Codex Plus 账号定时发送轻量请求；失败后查询五小时额度重置时间，等待重置后重试。通过管理页面即可设置计划、查看额度和手动唤醒，支持 Windows、macOS 和 Linux。
@@ -189,7 +189,7 @@ cpa-codex-5h-reset/
 ├── registry.json           # CPA 插件商店源
 ├── README.md               # 中文说明（默认）
 ├── README_EN.md            # 英文说明
-└── LICENSE                 # MIT 许可证
+└── LICENSE                 # MITNC-1.0 许可证
 ```
 
 ## Star History
@@ -198,4 +198,4 @@ cpa-codex-5h-reset/
 
 ## 许可证
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目采用 [MITNC-1.0](LICENSE)。第三方依赖沿用各自的许可。

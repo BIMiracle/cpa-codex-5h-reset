@@ -67,7 +67,7 @@ jobs:
           python scripts/routing-smoke.py $library
           if ($LASTEXITCODE -ne 0) { throw 'Routing ABI smoke failed' }
           $zip = "dist/cpa-codex-5h-reset_${version}_$($env:GOOS)_$($env:GOARCH).zip"
-          Compress-Archive -LiteralPath $library -DestinationPath $zip
+          Compress-Archive -LiteralPath $library,'LICENSE' -DestinationPath $zip
       - uses: actions/upload-artifact@v4
         with:
           name: plugin-${{ matrix.goos }}-${{ matrix.goarch }}
